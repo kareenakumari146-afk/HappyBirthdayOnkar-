@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Special Surprise ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@400;600;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating Cute Background Hearts & Stars -->
+  <div class="floating-bg" id="floatingBg"></div>
+
+  <!-- SCREEN 1: Teaser Page -->
+  <section class="screen active" id="screen1">
+    <div class="card bounce-in">
+      <div class="emoji-top">✨🎁✨</div>
+      <h1 class="title-en">Guess what's coming up?</h1>
+      <p class="sub-text">Kuch bahut hi special hone wala hai...</p>
+      <div class="ask-box">
+        <p class="ask-text">Main bataun? 🤭</p>
+        <button class="cute-btn" id="startBtn">Jaanne ke liye click karo 👆</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 2: December Calendar (23 Dec Marked) -->
+  <section class="screen" id="screen2">
+    <div class="card pop-in">
+      <div class="cal-header">
+        <span>🗓️ December</span>
+        <span class="badge">Special Day!</span>
+      </div>
+      <div class="cal-grid">
+        <div class="day-name">Sun</div><div class="day-name">Mon</div><div class="day-name">Tue</div>
+        <div class="day-name">Wed</div><div class="day-name">Thu</div><div class="day-name">Fri</div><div class="day-name">Sat</div>
+        
+        <div class="date empty"></div><div class="date empty"></div>
+        <div class="date">1</div><div class="date">2</div><div class="date">3</div><div class="date">4</div><div class="date">5</div>
+        <div class="date">6</div><div class="date">7</div><div class="date">8</div><div class="date">9</div><div class="date">10</div><div class="date">11</div><div class="date">12</div>
+        <div class="date">13</div><div class="date">14</div><div class="date">15</div><div class="date">16</div><div class="date">17</div><div class="date">18</div><div class="date">19</div>
+        <div class="date">20</div><div class="date">21</div><div class="date">22</div>
+        <div class="date special-date" id="specialDate">
+          <span>23</span>
+          <small>🎂❤️</small>
+        </div>
+        <div class="date">24</div><div class="date">25</div><div class="date">26</div>
+        <div class="date">27</div><div class="date">28</div><div class="date">29</div><div class="date">30</div><div class="date">31</div>
+      </div>
+      <p class="cal-caption">23 December — Sabse pyara din! ✨</p>
+      <div class="auto-bar"><div class="auto-fill" id="calProgress"></div></div>
+    </div>
+  </section>
+
+  <!-- SCREEN 3: Auto-Playing Cute Story Animation -->
+  <section class="screen" id="screen3">
+    <div class="card story-card">
+      <div class="story-dots">
+        <span class="dot active" id="dot0"></span>
+        <span class="dot" id="dot1"></span>
+        <span class="dot" id="dot2"></span>
+      </div>
+
+      <!-- Scene 1: Mom holding baby -->
+      <div class="scene active" id="scene0">
+        <div class="illustration float-slow">
+          <svg viewBox="0 0 260 220" width="230" height="195">
+            <!-- Soft Halo -->
+            <circle cx="130" cy="110" r="88" fill="#ffe3ec" />
+            <!-- Mom Body & Hair -->
+            <path d="M85,95 Q80,45 125,45 Q170,45 165,95 L172,155 L78,155 Z" fill="#5c3a4d"/>
+            <circle cx="125" cy="82" r="24" fill="#ffdbac"/>
+            <!-- Mom Smile & Eyes -->
+            <path d="M114,80 Q118,76 122,80" stroke="#4a2c38" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <path d="M128,80 Q132,76 136,80" stroke="#4a2c38" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <path d="M120,90 Q125,95 130,90" stroke="#e05a7a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <circle cx="112" cy="86" r="4" fill="#ff9ebb" opacity="0.7"/>
+            <circle cx="138" cy="86" r="4" fill="#ff9ebb" opacity="0.7"/>
+            <!-- Mom Dress -->
+            <path d="M88,112 Q125,105 162,112 L175,190 L75,190 Z" fill="#ff758f"/>
+            <!-- Baby Wrapped in Cute Blanket -->
+            <ellipse cx="132" cy="138" rx="34" ry="20" transform="rotate(-15 132 138)" fill="#bde0fe"/>
+            <circle cx="110" cy="130" r="14" fill="#ffdbac"/>
+            <circle cx="106" cy="128" r="2" fill="#4a2c38"/>
+            <circle cx="114" cy="127" r="2" fill="#4a2c38"/>
+            <path d="M108,134 Q111,137 114,134" stroke="#e05a7a" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <!-- Mom Arms Holding Baby -->
+            <path d="M92,120 Q115,158 158,142" stroke="#ffdbac" stroke-width="11" fill="none" stroke-linecap="round"/>
+            <!-- Floating Hearts -->
+            <text x="55" y="65" font-size="20">💖</text>
+            <text x="180" y="75" font-size="18">✨</text>
+          </svg>
+        </div>
+        <h2 class="scene-title">Ek pyari si shuruat... 👶</h2>
+        <p class="scene-desc">Jab tum chhote se the, aur maa ne tumhe bade pyaar se apni god mein uthaya tha.</p>
+      </div>
+
+      <!-- Scene 2: Mom teaching toddler to walk -->
+      <div class="scene" id="scene1">
+        <div class="illustration walk-bounce">
+          <svg viewBox="0 0 260 220" width="230" height="195">
+            <circle cx="130" cy="110" r="88" fill="#e2ece9" />
+            <!-- Ground -->
+            <ellipse cx="130" cy="188" rx="85" ry="10" fill="#cddafd" />
+            <!-- Mom -->
+            <circle cx="92" cy="65" r="20" fill="#5c3a4d"/>
+            <circle cx="92" cy="68" r="17" fill="#ffdbac"/>
+            <path d="M85,66 Q88,63 91,66" stroke="#4a2c38" stroke-width="2" fill="none"/>
+            <path d="M94,66 Q97,63 100,66" stroke="#4a2c38" stroke-width="2" fill="none"/>
+            <path d="M88,74 Q92,78 96,74" stroke="#e05a7a" stroke-width="2" fill="none"/>
+            <path d="M72,88 L112,88 L120,160 L65,160 Z" fill="#ff8fab"/>
+            <line x1="82" y1="160" x2="82" y2="184" stroke="#ffdbac" stroke-width="7" stroke-linecap="round"/>
+            <line x1="102" y1="160" x2="102" y2="184" stroke="#ffdbac" stroke-width="7" stroke-linecap="round"/>
+            <!-- Little Kid Walking -->
+            <circle cx="162" cy="108" r="15" fill="#ffdbac"/>
+            <path d="M150,102 Q162,90 174,102" fill="#3d2c2e"/>
+            <circle cx="158" cy="107" r="2" fill="#4a2c38"/>
+            <circle cx="167" cy="107" r="2" fill="#4a2c38"/>
+            <path d="M159,113 Q162,116 166,113" stroke="#e05a7a" stroke-width="2" fill="none"/>
+            <rect x="149" y="124" width="26" height="34" rx="8" fill="#4cc9f0"/>
+            <line x1="155" y1="158" x2="152" y2="184" stroke="#ffdbac" stroke-width="6" stroke-linecap="round"/>
+            <line x1="169" y1="158" x2="174" y2="182" stroke="#ffdbac" stroke-width="6" stroke-linecap="round"/>
+            <!-- Holding Hands -->
+            <path d="M110,105 Q130,122 149,130" stroke="#ffdbac" stroke-width="7" fill="none" stroke-linecap="round"/>
+            <text x="122" y="95" font-size="18">👣</text>
+            <text x="182" y="80" font-size="18">🌟</text>
+          </svg>
+        </div>
+        <h2 class="scene-title">Dheere-dheere bade hote hue... 👣</h2>
+        <p class="scene-desc">Maa ka haath pakad kar tumne chalna sikha aur har kadam par aage badhte gaye.</p>
+      </div>
+
+      <!-- Scene 3: Growing up, meeting, chatting & blushing on phone -->
+      <div class="scene" id="scene2">
+        <div class="illustration">
+          <svg viewBox="0 0 280 220" width="250" height="195">
+            <circle cx="140" cy="110" r="92" fill="#fde2e4" />
+            <!-- Girl Character (Left) -->
+            <path d="M52,85 Q50,48 80,48 Q110,48 108,85 L112,135 L48,135 Z" fill="#3d2c2e"/>
+            <circle cx="80" cy="78" r="18" fill="#ffdbac"/>
+            <circle cx="74" cy="76" r="2.2" fill="#3d2c2e"/>
+            <circle cx="86" cy="76" r="2.2" fill="#3d2c2e"/>
+            <!-- Rosy Blushing Cheeks -->
+            <circle cx="69" cy="82" r="4.5" fill="#ff4d6d" opacity="0.65" class="blush-pulse"/>
+            <circle cx="91" cy="82" r="4.5" fill="#ff4d6d" opacity="0.65" class="blush-pulse"/>
+            <path d="M75,85 Q80,90 85,85" stroke="#d90429" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M56,102 Q80,96 104,102 L110,175 L50,175 Z" fill="#ff7096"/>
+            <!-- Girl Phone -->
+            <rect x="92" y="108" width="14" height="22" rx="3" fill="#2b2d42"/>
+            <rect x="94" y="111" width="10" height="15" rx="1" fill="#bde0fe"/>
+
+            <!-- Boy Character (Right) -->
+            <circle cx="200" cy="78" r="18" fill="#ffdbac"/>
+            <path d="M182,73 Q200,52 218,73 Q210,63 182,73 Z" fill="#2b2d42"/>
+            <circle cx="194" cy="76" r="2.2" fill="#3d2c2e"/>
+            <circle cx="206" cy="76" r="2.2" fill="#3d2c2e"/>
+            <!-- Rosy Blushing Cheeks -->
+            <circle cx="189" cy="82" r="4.5" fill="#ff4d6d" opacity="0.65" class="blush-pulse"/>
+            <circle cx="211" cy="82" r="4.5" fill="#ff4d6d" opacity="0.65" class="blush-pulse"/>
+            <path d="M195,85 Q200,90 205,85" stroke="#d90429" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M174,102 Q200,96 226,102 L232,175 L168,175 Z" fill="#4895ef"/>
+            <!-- Boy Phone -->
+            <rect x="174" y="108" width="14" height="22" rx="3" fill="#2b2d42"/>
+            <rect x="176" y="111" width="10" height="15" rx="1" fill="#bde0fe"/>
+
+            <!-- Chat Bubbles & Call Icons in Center -->
+            <rect x="115" y="42" width="50" height="22" rx="11" fill="#ffffff"/>
+            <text x="124" y="57" font-size="11" font-family="Fredoka" fill="#ff4d6d">Hii! 😊💬</text>
+            <rect x="118" y="72" width="46" height="22" rx="11" fill="#ffccd5"/>
+            <text x="125" y="87" font-size="11" font-family="Fredoka" fill="#590d22">Hehe 🙈📞</text>
+            <text x="131" y="128" font-size="22" class="heart-beat">💓</text>
+          </svg>
+        </div>
+        <h2 class="scene-title">Aur phir hum mile... 📱🙈</h2>
+        <p class="scene-desc">Phone par cute chats, lambi calls aur baaton-baaton mein dono ka yun blush karna!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 4: Gift Giving Scene -->
+  <section class="screen" id="screen4">
+    <div class="card pop-in">
+      <div class="wish-banner">🎉 Happy Birthday Onkar! 🎉</div>
+      <div class="illustration">
+        <svg viewBox="0 0 280 200" width="250" height="180">
+          <circle cx="140" cy="100" r="85" fill="#fff0f3" />
+          <!-- Kareena (Female Character) -->
+          <path d="M48,78 Q46,44 74,44 Q102,44 100,78 L104,125 L44,125 Z" fill="#3d2c2e"/>
+          <circle cx="74" cy="72" r="16" fill="#ffdbac"/>
+          <circle cx="69" cy="70" r="2" fill="#3d2c2e"/>
+          <circle cx="79" cy="70" r="2" fill="#3d2c2e"/>
+          <path d="M70,78 Q74,82 78,78" stroke="#e05a7a" stroke-width="2" fill="none"/>
+          <path d="M52,94 Q74,88 96,94 L102,165 L46,165 Z" fill="#ff758f"/>
+          <text x="52" y="182" font-size="12" font-family="Fredoka" fill="#c9184a">Kareena</text>
+
+          <!-- Onkar (Male Character) -->
+          <circle cx="206" cy="72" r="16" fill="#ffdbac"/>
+          <path d="M190,68 Q206,48 222,68 Q214,58 190,68 Z" fill="#2b2d42"/>
+          <circle cx="201" cy="70" r="2" fill="#3d2c2e"/>
+          <circle cx="211" cy="70" r="2" fill="#3d2c2e"/>
+          <path d="M202,78 Q206,82 210,78" stroke="#e05a7a" stroke-width="2" fill="none"/>
+          <path d="M182,94 Q206,88 230,94 L236,165 L176,165 Z" fill="#4cc9f0"/>
+          <text x="190" y="182" font-size="12" font-family="Fredoka" fill="#0077b6">Onkar</text>
+
+          <!-- Giving Gift Arrow -->
+          <text x="128" y="65" font-size="22">💝</text>
+        </svg>
+      </div>
+      <p class="gift-msg">Meri taraf se tumhare liye ek chhota sa gift! 🎁</p>
+      
+      <!-- Interactive Gift Box -->
+      <div class="gift-box-wrap" id="giftBox">
+        <div class="gift-lid">🎀</div>
+        <div class="gift-body">🎁</div>
+        <span class="tap-hint">Tap to Open! 👆</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 5: Teddy Bear + Letter Reveal -->
+  <section class="screen" id="screen5">
+    <div class="card bounce-in">
+      <h2 class="teddy-title">A Cute Teddy For You! 🧸</h2>
+      <div class="teddy-container">
+        <!-- Cute SVG Teddy Bear Holding Envelope -->
+        <svg viewBox="0 0 240 220" width="210" height="190">
+          <!-- Ears -->
+          <circle cx="78" cy="52" r="22" fill="#b07d62"/>
+          <circle cx="78" cy="52" r="12" fill="#e6ccb2"/>
+          <circle cx="162" cy="52" r="22" fill="#b07d62"/>
+          <circle cx="162" cy="52" r="12" fill="#e6ccb2"/>
+          <!-- Head -->
+          <circle cx="120" cy="82" r="44" fill="#c38e70"/>
+          <!-- Snout -->
+          <ellipse cx="120" cy="92" rx="18" ry="14" fill="#ede0d4"/>
+          <ellipse cx="120" cy="87" rx="6" ry="4" fill="#4a2c2a"/>
+          <path d="M114,96 Q120,102 126,96" stroke="#4a2c2a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <!-- Eyes & Blush -->
+          <circle cx="103" cy="76" r="4" fill="#2b2d42"/>
+          <circle cx="104" cy="75" r="1.3" fill="#ffffff"/>
+          <circle cx="137" cy="76" r="4" fill="#2b2d42"/>
+          <circle cx="138" cy="75" r="1.3" fill="#ffffff"/>
+          <circle cx="94" cy="86" r="6" fill="#ff8fa3" opacity="0.6"/>
+          <circle cx="146" cy="86" r="6" fill="#ff8fa3" opacity="0.6"/>
+          <!-- Body -->
+          <ellipse cx="120" cy="155" rx="46" ry="42" fill="#c38e70"/>
+          <ellipse cx="120" cy="158" rx="28" ry="26" fill="#ede0d4"/>
+          <!-- Feet -->
+          <circle cx="85" cy="192" r="16" fill="#b07d62"/>
+          <circle cx="85" cy="192" r="9" fill="#e6ccb2"/>
+          <circle cx="155" cy="192" r="16" fill="#b07d62"/>
+          <circle cx="155" cy="192" r="9" fill="#e6ccb2"/>
+          <!-- Arms holding Envelope -->
+          <ellipse cx="76" cy="142" rx="14" ry="22" transform="rotate(-25 76 142)" fill="#b07d62"/>
+          <ellipse cx="164" cy="142" rx="14" ry="22" transform="rotate(25 164 142)" fill="#b07d62"/>
+        </svg>
+
+        <!-- Clickable Letter Button -->
+        <button class="letter-btn pulse-btn" id="openLetterBtn">
+          💌 Isme ek Letter hai — Open karo!
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL: Letter Content -->
+  <div class="modal-overlay" id="letterModal">
+    <div class="letter-paper">
+      <div class="letter-top">✨ For You ✨</div>
+      <p class="letter-text">
+        Happy Birthday my favorite person, <strong>Onkar</strong>! 🎂💖<br><br>
+        God bless you, you may always be happy. Tumhari saari ichhayein puri hon aur tum hamesha aise hi muskurate raho. ✨
+      </p>
+      <div class="signature-box">
+        <span class="with-love">With best wishes,</span>
+        <div class="signature">Kareena Choudhary</div>
+      </div>
+      <button class="cute-btn small-btn" id="finishBtn">Aage dekho ✨</button>
+    </div>
+  </div>
+
+  <!-- SCREEN 6: Cute Funny Ending -->
+  <section class="screen" id="screen6">
+    <div class="card bounce-in ending-card">
+      <div class="emoji-top">🎂🍕🥳</div>
+      <h2 class="ending-text">
+        Haan ab zyada khush mat ho,<br>party de dena chup chap 😁
+      </h2>
+      <p class="ending-sub">Once again, Happy Birthday Onkar! 🎉</p>
+      <button class="cute-btn replay-btn" onclick="location.reload()">Phir se dekho 🔄</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
